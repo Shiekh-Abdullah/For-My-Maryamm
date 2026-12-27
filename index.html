@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <meta name="description" content="A little New Year surprise.">
+  <title>A Little Surprise ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to the beginning">✦ <span>For my Maryam</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main class="page-stage">
+    <div class="page-counter" id="pageCounter" aria-live="polite">01 / 05</div>
+    <section class="hero section active-page" id="home">
+      <p class="eyebrow">A NEW YEAR · A LITTLE SURPRISE</p>
+      <h1>I love you,<br><em>more than words can say.</em></h1>
+      <p class="hero-copy">I made a little corner of the internet just for my jaanuu 🌷</p>
+      <button class="heart-button" id="beginButton" type="button" aria-label="Open the surprise">
+        <span aria-hidden="true">♥</span>
+      </button>
+      <p class="heart-hint">TAP THE HEART TO BEGIN</p>
+      <div class="scroll-note">TAKE YOUR TIME <span>↓</span></div>
+    </section>
+
+    <section class="bouquet-section section page" id="surprise">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h2>A bouquet that<br><em>never fades.</em></h2>
+      <div class="bouquet-art" id="bouquet" role="img" aria-label="A bouquet of twenty white, red, pink and purple tulips swaying in a gentle breeze, sparkling with starlight"></div>
+      <p class="soft-copy">A small reminder that you deserve beautiful things.</p>
+      <button class="heart-button page-next" type="button" aria-label="Go to memories"><span aria-hidden="true">♥</span></button>
+      <p class="heart-hint">A LITTLE MORE…</p>
+    </section>
+
+    <section class="memories-section section page" id="memories">
+      <p class="eyebrow">LITTLE MOMENTS, BIG MEANING</p>
+      <h2>Our little<br><em>memory lane.</em></h2>
+      <p class="soft-copy">A few moments I'd like to keep close.</p>
+      <div class="memory-grid">
+        <figure class="memory-card">
+          <p class="memory-text">Write your first favourite memory here.</p>
+          <figcaption><span>01</span> A favourite moment</figcaption>
+        </figure>
+        <figure class="memory-card">
+          <p class="memory-text">Write something you love about her here.</p>
+          <figcaption><span>02</span> One to remember</figcaption>
+        </figure>
+        <figure class="memory-card">
+          <p class="memory-text">Write a wish for the two of you here.</p>
+          <figcaption><span>03</span> A moment worth keeping</figcaption>
+        </figure>
+      </div>
+      <button class="heart-button page-next" type="button" aria-label="Read the letter"><span aria-hidden="true">♥</span></button>
+      <p class="heart-hint">NEXT SURPRISE</p>
+    </section>
+
+    <section class="letter-section section page" id="letter">
+      <p class="eyebrow">A NOTE FOR THE NEW YEAR</p>
+      <article class="letter">
+        <div class="letter-mark">✦</div>
+        <p class="letter-date">31 DECEMBER · A NEW BEGINNING</p>
+        <h2>Dear you,</h2>
+        <p class="letter-body">As another year begins, I wanted to make something that feels a little more personal than a message on a screen.</p>
+        <p class="letter-body">Thank you for being part of my days and for the moments we've shared. I hope this new year brings you peace, happiness, and plenty of reasons to smile.</p>
+        <p class="letter-body">Here's to new memories, little adventures, and all the good things still ahead.</p>
+        <p class="signature">With care, <span>[Your name]</span></p>
+      </article>
+      <button class="heart-button page-next" type="button" aria-label="Continue to the final surprise"><span aria-hidden="true">♥</span></button>
+      <p class="heart-hint">ONE LAST PAGE</p>
+    </section>
+
+    <section class="closing section page">
+      <div class="sparkle">✧</div>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>Happy New Year,<br><em>[Her name].</em></h2>
+      <p class="soft-copy">May this year be gentle with you and full of beautiful surprises.</p>
+      <button class="heart-button restart-button" id="restartButton" type="button" aria-label="Start again"><span aria-hidden="true">↺</span></button>
+      <p class="heart-hint">FROM THE BEGINNING, AGAIN</p>
+    </section>
+  </main>
+
+  <footer>MADE WITH CARE · <span>✦</span> · [YEAR]</footer>
+
+  <!-- Add a music file named song.mp3 inside assets/music/.
+       Use music you created or have permission to use. -->
+  <audio id="backgroundMusic" src="assets/music/song.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
